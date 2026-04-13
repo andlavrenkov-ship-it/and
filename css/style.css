@@ -1,0 +1,125 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0
+
+
+}
+.menu{
+    display: flex;
+    background-color: aquamarine;
+    padding: 10px 0;
+
+}
+.menu li{
+list-style: none;
+position: relative;
+
+}
+.menu a{
+
+    color: rgb(17, 9, 9);
+    text-decoration: none;
+    padding: 10px 20px;
+    display: block;
+    transition: 0.3;
+
+}
+.menu a:hover{
+background: lightblue;
+border-radius:5px ;
+}
+.submenu{
+display: none;
+position: absolute;
+top: 100%;
+background: lightskyblue;
+left: 0;
+padding: 0;
+margin: 0;
+border-radius: 5px;
+min-width: 150px;
+}
+.submenu li a{
+padding: 10px;
+
+}
+.menu li:hover .submenu{
+
+display: block;
+
+
+
+
+}
+.post{
+background: rgb(181, 120, 209);
+border: 1px solid rgb(143, 238, 194);
+border-radius: 10px;
+padding:15px ;
+margin-bottom: 20px;
+}
+.post-content{
+display: flex;
+margin-bottom: 15px;
+}
+.post-img img{
+width: 150px;
+height: 130px;
+border-radius: 10px;
+margin-right: 20px;
+}
+.post-text h3{
+    margin-bottom: 10px;
+}
+.post-text p{
+    line-height: 1.4;
+}
+.comments{
+    margin-top: 10px;
+}
+.comment{
+padding: 10px 15px;
+}
+.q::before{
+    content: "🌟 ";
+}
+.w{
+    margin-bottom: 10px;
+    color: lime;
+}
+.post-img img:hover{
+    transform: scale(1.15);
+}
+.qmenu{
+    display: flex;
+    background-color: rgb(127, 197, 255);
+    padding: 10px 0;
+}
+.qmenu li{
+
+    color: rgb(17, 9, 9);
+    text-decoration: none;
+    padding: 10px 20px;
+    display: block;
+    transition: 0.3;
+
+}
+#qq{
+border-radius: 5px;
+height: 70px;
+width: 70px;
+}
+.qqq:hover{
+    transform: scale(1.1);
+}
+.qqq{
+    background-color: red;
+    color: white;
+}
+.w1{
+    margin-bottom: 10px;
+    color: rgb(224, 198, 79);
+}
+#a{
+    background-color: violet;
+}
